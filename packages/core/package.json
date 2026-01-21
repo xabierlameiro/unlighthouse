@@ -89,7 +89,7 @@
     "@types/node": "^20.2.5",
     "@types/object-hash": "^3.0.2",
     "@types/ws": "^8.5.4",
-    "lodash-es": "^4.17.15"
+    "lodash-es": "^4.17.23"
   },
   "pnpm": {
     "packageExtensions": {
