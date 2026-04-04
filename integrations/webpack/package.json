@@ -41,7 +41,7 @@
   "dependencies": {
     "@unlighthouse/core": "workspace:*",
     "@unlighthouse/server": "workspace:*",
-    "defu": "^6.1.2",
+    "defu": "^6.1.5",
     "lodash-es": "^4.17.21",
     "unplugin": "^1.3.1"
   },
