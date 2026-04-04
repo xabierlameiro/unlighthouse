@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@headlessui/vue": "^1.7.13",
-    "defu": "^6.1.2",
+    "defu": "^6.1.5",
     "fuse.js": "^6.6.2",
     "lodash-es": "^4.17.21",
     "ufo": "^0.8.6",
